@@ -6,12 +6,17 @@
   <title>Contact Us | Multimedia University of Kenya</title>
   <meta name="description" content="Contact our group of IT students at Multimedia University of Kenya by email, or find us on GitHub and LinkedIn.">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/nav.js" defer></script>
 </head>
 <body class="theme-contact">
   <a class="skip" href="#main">Skip to main content</a>
   <header class="site-header">
     <p class="brand">Magadi Devs <span>IT Students, Multimedia University of Kenya</span></p>
-    <nav aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span>Menu</span>
+    </button>
+    <nav id="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
       <a href="members.html">Members</a>
